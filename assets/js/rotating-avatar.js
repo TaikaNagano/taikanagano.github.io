@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", function () {
         currentAvatar
       );
       avatar.src = avatarImages[currentAvatar];
-    }, 20000);
+    }, 180000);
   }
 
 
@@ -84,7 +84,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       }, 600);
 
-    }, 15000);
+    }, 180000);
   }
 
 });

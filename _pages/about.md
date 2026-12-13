@@ -7,11 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-
+<!--
 
 <div class="handout-banner">
-    <a href="/handouts/" target="_blank" rel="noopener">Handout for WECOL 2026</a>
+    <a href="/handouts/" target="_blank" rel="noopener">Handout for XXX 2026</a>
 </div>
+
+-->
 
 
 

@@ -20,11 +20,6 @@ redirect_from:
 - Apr 2025 -- **Part-time Lecturer**
   - Faculty of International Studies, Setsunan University (Osaka, Japan)
 
-# Research Interests
-
-- **Specialization:** Linguistics (morphology, syntax)
-- **Interests:** adjunction, allomorphy, applicative constructions, argument alternations, argument structure, benefactives, causatives, Distributed Morphology, ECM, event semantics, Generative Grammar, middles, Nanosyntax, passives, and syncretism
-
 # Education
 
 - Apr 2024 -- **Doctoral Program in Language and Culture**, The University of Osaka (Osaka, Japan)

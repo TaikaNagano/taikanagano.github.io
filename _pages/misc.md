@@ -24,4 +24,9 @@ author_profile: true
     <p>Meet my Chihuahua.</p>
   </a>
 
+    <a class="misc-card" href="/tweets/">
+    <h2>Tweeter</h2>
+    <p>My tweets</p>
+  </a>
+
 </div>

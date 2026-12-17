@@ -4,5 +4,6 @@ title: "Tweets"
 permalink: /tweets/
 author_profile: true
 ---
-
-<a class="twitter-timeline" href="https://x.com/TaikaNagano?ref_src=twsrc%5Etfw">Posts by TaikaNagano</a> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+<!-- Elfsight Twitter Feed | Untitled Twitter Feed -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-c85bdb6a-eee6-4d88-84a7-b986edf75a22" data-elfsight-app-lazy></div>

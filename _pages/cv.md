@@ -11,25 +11,6 @@ redirect_from:
 
 <h3><a class="taglink" href="/files/cv.pdf">pdf</a></h3>
 
-# Current & Upcoming Affiliations
-
-- Apr 2024 -- **PhD Student**
-  - Division of Language and Culture, Graduate School of Humanities, The University of Osaka (Osaka, Japan)
-
-- Apr 2026 -- **JSPS Research Fellow (DC2)**
-  - Japan Society for the Promotion of Science (JSPS)
-
-- Apr 2025 -- **Part-time Lecturer**
-  - Faculty of International Studies, Setsunan University (Osaka, Japan)
-
-- Apr 2027 -- **Part-time Lecturer (Incoming)**
-  - Faculty of Foreign Studies, Kobe City University of Foreign Studies (Hyogo, Japan)
-
-# Research Interests
-
-- **Specialization:** Linguistics
-- **Interests:** Syntax, morphology, and (lexical) semantics
-
 # Education
 
 - Apr 2024 -- **Doctoral Program in Language and Culture**, The University of Osaka (Osaka, Japan)
@@ -43,6 +24,30 @@ redirect_from:
 - Apr 2018 -- Mar 2022 **B.A. in Foreign Studies**, Kobe City University of Foreign Studies (Hyogo, Japan)
   - Thesis: *Syntactic Asymmetry in the Dative Alternation: A Case of the English Verb-Particle Construction*
   - Committee: Norio Nasu, Franklin Chang
+
+# Employment
+
+## Academic
+
+- Apr 2025 -- **Part-time Lecturer**
+  - Faculty of International Studies, Setsunan University (Osaka, Japan)
+
+- Apr 2027 -- **Part-time Lecturer (Incoming)**
+  - Faculty of Foreign Studies, Kobe City University of Foreign Studies (Hyogo, Japan)
+
+## Non Academic
+
+- Aug 2026 -- Mar 2027 **Part-time Lecturer**, Josho Gakuen High School (Osaka, Japan)
+
+- Apr 2024 -- Mar 2026 **Part-time Lecturer**, Josho Gakuen High School & Junior High School (Osaka, Japan)
+
+- Apr 2024 -- Mar 2025 **Part-time Lecturer**, Naniwa Gakuin High School (Osaka, Japan)
+
+- Apr 2023 -- Mar 2024 **Part-time Lecturer**, Sakai Liberal Junior High School (Osaka, Japan)
+
+- Apr 2023 -- Mar 2024 **Part-time Lecturer**, Kyoto Nishiyama High School (Kyoto, Japan)
+
+
 
 # Research Experience
 
@@ -117,17 +122,6 @@ redirect_from:
 
 - Feb 2023 **Proofreader**, *Kansai Linguistic Society (KLS) Selected Papers 5*
 
-# Other Experience
-
-- Aug 2026 -- Mar 2027 **Part-time Lecturer**, Josho Gakuen High School (Osaka, Japan)
-
-- Apr 2024 -- Mar 2026 **Part-time Lecturer**, Josho Gakuen High School & Junior High School (Osaka, Japan)
-
-- Apr 2024 -- Mar 2025 **Part-time Lecturer**, Naniwa Gakuin High School (Osaka, Japan)
-
-- Apr 2023 -- Mar 2024 **Part-time Lecturer**, Sakai Liberal Junior High School (Osaka, Japan)
-
-- Apr 2023 -- Mar 2024 **Part-time Lecturer**, Kyoto Nishiyama High School (Kyoto, Japan)
 
 # Skills
 

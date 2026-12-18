@@ -34,6 +34,8 @@ I also enjoy collaborative research. I am currently working with [Akitaka Yamada
 
 Outside of linguistics, I enjoy going for drives with my friends, playing with [my Chihuahua](https://taikanagano.github.io/chihuahua/), and shopping at outlet malls (but only when I'm feeling "rich"!).
 
+<hr class="research-divider">
+
 News
 ======
 <ul>
@@ -44,6 +46,8 @@ News
 
 [Full list →](/year-archive/)
 
+
+<hr class="research-divider">
 
 Recent Publications
 ======
@@ -56,6 +60,8 @@ Recent Publications
 
 [Full list →](/publications/)
 
+<hr class="research-divider">
+
 Recent Presentations
 ======
 {% assign recent_presentations = site.presentations | sort: "date" | reverse %}
@@ -66,5 +72,7 @@ Recent Presentations
 </ul>
 
 [Full list →](/presentations/)
+
+<hr class="research-divider">
 
 [View the Talk Map →](/talkmap/)

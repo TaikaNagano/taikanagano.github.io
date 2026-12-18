@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<h3><a class="taglink" href="/files/cv.pdf">pdf</a></h3>
+### The PDF version is available: <a class="taglink" href="/files/cv.pdf">pdf</a>
 
 
 <hr class="research-divider">
@@ -40,7 +40,7 @@ redirect_from:
 - Apr 2027 -- **Part-time Lecturer (Incoming)**
   - Faculty of Foreign Studies, Kobe City University of Foreign Studies (Hyogo, Japan)
 
-## Non Academic
+## Non-Academic
 
 - Aug 2026 -- Mar 2027 **Part-time Lecturer**, Josho Gakuen High School (Osaka, Japan)
 

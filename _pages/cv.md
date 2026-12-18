@@ -11,6 +11,11 @@ redirect_from:
 
 <h3><a class="taglink" href="/files/cv.pdf">pdf</a></h3>
 
+
+<hr class="research-divider">
+
+
+
 # Education
 
 - Apr 2024 -- **Doctoral Program in Language and Culture**, The University of Osaka (Osaka, Japan)
